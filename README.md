@@ -11,7 +11,7 @@ index.html        вся разметка и контент
 styles.css        оформление, адаптив, анимации
 script.js         прогресс скролла, reveal-анимации, счётчики, активный пункт меню
 favicon.svg       иконка
-Batin_Andrey_CV.pdf  резюме для скачивания
+Batin_Andrey_CV.pdf  актуальная .NET-версия резюме для скачивания (копия Batin_Andrey_CV_NET_2026.pdf)
 ```
 
 ## Локальный запуск
