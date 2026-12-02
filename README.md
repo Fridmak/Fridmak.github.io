@@ -27,3 +27,7 @@ python -m http.server 8123
 Контент — прямо в `index.html`: секции идут по порядку `hero → metrics → experience →
 projects → oss → stack → education → contact`. Стили — в `styles.css`, токены темы
 в `:root` (цвета, радиусы, шрифты).
+
+`Batin_Andrey_CV.pdf` — копия актуальной .NET-версии из `Резюме_ИТОГ/Batin_Andrey_CV_NET_2026.pdf`: после пересборки резюме файл нужно скопировать заново.
+
+Числа в блоке `metrics` задаются атрибутом `data-value` у элементов `.counter`; `script.js` анимирует только числа, текст в `.metric__value` не анимируется.
